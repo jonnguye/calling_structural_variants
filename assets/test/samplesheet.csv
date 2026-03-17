@@ -1,0 +1,2 @@
+sample,fastq_1,fastq_2
+TEST01,assets/test/reads/TEST01_R1.fastq.gz,assets/test/reads/TEST01_R2.fastq.gz

@@ -1,0 +1,26 @@
+# Nextflow execution directories
+work/
+.nextflow/
+.nextflow.log*
+
+# Pipeline results
+results/
+results_test/
+
+# Nextflow timeline/report/trace (generated at runtime)
+pipeline_info/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
